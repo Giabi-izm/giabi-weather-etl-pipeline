@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables (sensitive data)
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Airflow logs and temporary files
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

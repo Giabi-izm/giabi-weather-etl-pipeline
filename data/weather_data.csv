@@ -1,0 +1,2 @@
+﻿city,country,temperature,feels_like,humidity,pressure,weather_description,wind_speed,created_at,extracted_at
+Thành phố Hồ Chí Minh,VN,31.15,38.15,74,1009,mây thưa,1.03,2026-05-26 16:42:02+00:00,2026-05-26 16:44:29.531814+00:00

@@ -1,0 +1,8 @@
+requests
+pandas
+python-dotenv
+apache-airflow==3.2.1
+psycopg2-binary
+SQLAlchemy
+streamlit
+plotly
