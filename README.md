@@ -277,9 +277,3 @@ Xoá cả volumes (mất hết dữ liệu):
 ```bash
 docker compose down -v
 ```
-
----
-
-## 📜 License
-
-Project này được phát triển cho mục đích học tập.
